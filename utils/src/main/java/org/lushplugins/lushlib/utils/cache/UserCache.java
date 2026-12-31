@@ -68,8 +68,8 @@ public abstract class UserCache<T> {
         });
     }
 
-    public void unloadUser(UUID uuid) {
-        userCache.remove(uuid);
+    public T unloadUser(UUID uuid) {
+        return userCache.remove(uuid);
     }
 
     public void onUserConnect(PlayerJoinEvent event) {
